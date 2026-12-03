@@ -1,0 +1,297 @@
+[
+  {
+    "id": "e-bikes",
+    "name": "Electric Bikes (E-Bikes)",
+    "slug": "e-bikes",
+    "status": "published",
+    "description": "Compare listed electric bike models, prices, and merchant coupons. Confirm final specifications and local regulations directly with the merchant.",
+    "isPrimary": true,
+    "displayOrder": 1,
+    "dbCategoryIds": [3],
+    "attributes": [
+      {
+        "key": "motorPowerWatts",
+        "label": "Peak Motor Power",
+        "unit": "W",
+        "type": "number",
+        "required": true,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "batteryWh",
+        "label": "Battery Capacity",
+        "unit": "Wh",
+        "type": "number",
+        "required": true,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "rangeMiles",
+        "label": "Max Range",
+        "unit": "mi",
+        "type": "number",
+        "required": false,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "tireSize",
+        "label": "Tire Size",
+        "type": "text",
+        "required": false,
+        "showInCard": false,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "suspension",
+        "label": "Suspension",
+        "type": "text",
+        "required": false,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "brakes",
+        "label": "Brakes",
+        "type": "text",
+        "required": false,
+        "showInCard": false,
+        "showInComparison": true,
+        "filterable": false
+      },
+      {
+        "key": "isFoldable",
+        "label": "Foldable Frame",
+        "type": "boolean",
+        "required": false,
+        "showInCard": false,
+        "showInComparison": true,
+        "filterable": true
+      }
+    ],
+    "useCases": [
+      {
+        "id": "all-terrain",
+        "label": "Off-Road & All-Terrain",
+        "description": "Dual-suspension fat-tire builds marketed for gravel, trails, sand, and snow.",
+        "filter": {
+          "attribute": "suspension",
+          "operator": "includes",
+          "value": "Dual"
+        }
+      },
+      {
+        "id": "commuting-comfort",
+        "label": "Everyday Commuting & Comfort",
+        "description": "Front-suspension and step-through builds listed for paved and mixed routes.",
+        "filter": {
+          "attribute": "suspension",
+          "operator": "includes",
+          "value": "Front"
+        }
+      },
+      {
+        "id": "long-range",
+        "label": "Long-Distance Rides (80+ mi)",
+        "description": "Models listed with up to 80+ miles rated range per charge.",
+        "filter": {
+          "attribute": "rangeMiles",
+          "operator": "gte",
+          "value": 80
+        }
+      }
+    ],
+    "finderQuestions": [
+      {
+        "id": "q-terrain",
+        "label": "Where do you plan to ride most?",
+        "type": "single",
+        "options": [
+          {
+            "id": "all-models",
+            "label": "Any terrain / Show all",
+            "filters": []
+          },
+          {
+            "id": "trails-rugged",
+            "label": "Rugged Trails & Off-Road (Dual Suspension)",
+            "description": "Front + rear shock absorption for uneven surfaces",
+            "filters": [
+              { "attribute": "suspension", "operator": "includes", "value": "Dual" }
+            ]
+          },
+          {
+            "id": "paved-mixed",
+            "label": "City & Mixed Paths (Front Suspension)",
+            "description": "Balanced comfort for streets and light gravel",
+            "filters": [
+              { "attribute": "suspension", "operator": "includes", "value": "Front" }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "q-range",
+        "label": "Do you need 80+ mile rated range specs?",
+        "type": "single",
+        "options": [
+          {
+            "id": "any-range",
+            "label": "Any range",
+            "filters": []
+          },
+          {
+            "id": "80-plus",
+            "label": "Yes, 80+ miles rated",
+            "filters": [
+              { "attribute": "rangeMiles", "operator": "gte", "value": 80 }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "q-foldable",
+        "label": "Do you require a foldable frame?",
+        "type": "single",
+        "options": [
+          {
+            "id": "no-pref",
+            "label": "No preference",
+            "filters": []
+          },
+          {
+            "id": "non-foldable",
+            "label": "Full-size fixed frame",
+            "filters": [
+              { "attribute": "isFoldable", "operator": "eq", "value": false }
+            ]
+          }
+        ]
+      }
+    ],
+    "disclaimers": [
+      "Safety Certification: Confirm UL 2849 (complete e-bike electrical system) and UL 2271 (battery pack) compliance directly on the manufacturer's product page prior to purchase.",
+      "Local Speed & Registration Rules: US Class 1/2/3 regulations (20–28 mph) and EU/UK EPAC rules (250W / 25 km/h) may govern where higher-wattage models can operate on public roads without registration.",
+      "Pricing & Spec Notice: Prices and offers can change; check the merchant before buying."
+    ]
+  },
+  {
+    "id": "portable-power-stations",
+    "name": "Portable Power Stations",
+    "slug": "portable-power-stations",
+    "status": "draft",
+    "description": "Draft category kept in repository for development only.",
+    "isPrimary": false,
+    "displayOrder": 2,
+    "attributes": [
+      {
+        "key": "capacityWh",
+        "label": "Battery Capacity",
+        "unit": "Wh",
+        "type": "number",
+        "required": true,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "acOutputWatts",
+        "label": "AC Output",
+        "unit": "W",
+        "type": "number",
+        "required": true,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "batteryChemistry",
+        "label": "Battery Chemistry",
+        "type": "text",
+        "required": true,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      },
+      {
+        "key": "solarInputMaxWatts",
+        "label": "Max Solar Input",
+        "unit": "W",
+        "type": "number",
+        "required": false,
+        "showInCard": false,
+        "showInComparison": true,
+        "filterable": false
+      },
+      {
+        "key": "fastChargeSupported",
+        "label": "Fast AC Charging",
+        "type": "boolean",
+        "required": false,
+        "showInCard": true,
+        "showInComparison": true,
+        "filterable": true
+      }
+    ],
+    "useCases": [
+      {
+        "id": "camping-portable",
+        "label": "Camping & Weekend Trips",
+        "description": "Portable units under 1500Wh for laptops, mini-fridges, and camp lighting.",
+        "filter": {
+          "attribute": "capacityWh",
+          "operator": "lte",
+          "value": 1500
+        }
+      },
+      {
+        "id": "home-backup",
+        "label": "Home Emergency Backup",
+        "description": "High-capacity stations 2000Wh+ for essential appliances during outages.",
+        "filter": {
+          "attribute": "capacityWh",
+          "operator": "gte",
+          "value": 2000
+        }
+      }
+    ],
+    "finderQuestions": [
+      {
+        "id": "q-power-use",
+        "label": "What is your primary backup or off-grid need?",
+        "type": "single",
+        "options": [
+          {
+            "id": "all-power",
+            "label": "Show all units",
+            "filters": []
+          },
+          {
+            "id": "camp-light",
+            "label": "Compact camping & electronics (<= 1500W AC)",
+            "filters": [
+              { "attribute": "acOutputWatts", "operator": "lte", "value": 1500 }
+            ]
+          },
+          {
+            "id": "heavy-backup",
+            "label": "Home backup & appliances (>= 2000W AC)",
+            "filters": [
+              { "attribute": "acOutputWatts", "operator": "gte", "value": 2000 }
+            ]
+          }
+        ]
+      }
+    ],
+    "disclaimers": [
+      "Draft category for development use only."
+    ]
+  }
+]

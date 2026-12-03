@@ -1,0 +1,7 @@
+DATABASE_URL="postgresql://admin_user:password@ep-example.us-east-1.aws.neon.tech/neondb?sslmode=require"
+SESSION_SECRET="replace-with-32-byte-random-secret"
+REBUILD_HOOK_URL="https://api.github.com/repos/owner/repo/actions/workflows/cf-deploy.yml/dispatches"
+REBUILD_HOOK_TOKEN="ghp_optional_pat_for_workflow_dispatch"
+CF_ACCESS_AUD=""
+CF_ACCESS_TEAM_DOMAIN=""
+R2_PUBLIC_BASE_URL="https://pub-example.r2.dev"

@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "newcodedeals-cf-frontend-test",
+  "main": "src/worker.ts",
+  "compatibility_date": "2025-01-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS"
+  },
+  "vars": {
+    "GO_REDIRECT_MODE": "worker",
+    "PUBLIC_INDEXING": "false"
+  }
+}

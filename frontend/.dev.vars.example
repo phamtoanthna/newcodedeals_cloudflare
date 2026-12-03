@@ -1,0 +1,2 @@
+# Local Wrangler secrets for /go/* Worker mode (do NOT commit .dev.vars)
+DATABASE_URL_READONLY="postgresql://readonly_user:password@ep-example.us-east-1.aws.neon.tech/neondb?sslmode=require"

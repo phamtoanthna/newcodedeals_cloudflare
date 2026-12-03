@@ -1,0 +1,21 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "newcodedeals-cf-admin-test",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-01-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS"
+  },
+  "r2_buckets": [
+    {
+      "binding": "MEDIA_BUCKET",
+      "bucket_name": "newcodedeals-cf-media-test"
+    }
+  ],
+  "vars": {
+    "REBUILD_DEBOUNCE_MINUTES": "5",
+    "R2_PUBLIC_BASE_URL": "https://pub-example.r2.dev"
+  }
+}
